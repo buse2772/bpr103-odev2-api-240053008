@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "masaNo": 2,
+    "kalemler": [
+      {
+        "urunId": 1,
+        "ad": "Filtre Kahve",
+        "adet": 1,
+        "birimFiyat": 85,
+        "araToplam": 85
+      }
+    ],
+    "toplam": 85,
+    "durum": "hazirlaniyor",
+    "olusturmaTarihi": "2026-12-22T13:06:34.481Z"
+  }
+]
